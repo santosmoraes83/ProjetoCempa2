@@ -1,0 +1,106 @@
+
+body {
+    padding-top: 95px;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #444;
+    font-weight: 300;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+
+.navbar {
+    min-height: 85px;
+    background-color: #ffffff !important;
+    transition: all 0.3s ease;
+}
+
+.logo-img {
+    height: 70px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #555 !important;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #004aad !important;
+}
+
+.btn-primary {
+    background-color: #004aad !important;
+    border-color: #004aad !important;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #003a8c !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 74, 173, 0.3)!important;
+}
+
+
+.hero-section {
+    background: linear-gradient(rgba(0, 74, 173, 0.7), rgba(0, 0, 0, 0.5)),
+                url('../img/recepcao.png');
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+   }
+
+
+.hover-card {
+    border-radius: 15px;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+
+.hover-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+    background-color: #ffffff;
+}
+
+.hover-card i {
+    color: #004aad;
+}
+
+
+footer {
+    background-color: #1a1a1a !important;
+}
+
+footer h5 {
+    color: #ffffff;
+    border-bottom: 2px solid #004aad;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+footer p, footer .text-light {
+    color: #e0e0e0 !important;
+    font-weight: 400;
+}
+
+footer strong {
+    color: #ffffff !important;
+}
+
+footer .bi {
+    color: #004aad;
+}
